@@ -99,7 +99,7 @@ Die erste und vermutlich naheliegendste Frage, die sich mit diesen Daten beantwo
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
     title="Gesamtzahl der Zwischenrufe pro Jahr"
     allow="clipboard-write"
   ></iframe>
@@ -114,7 +114,7 @@ Um diesen Effekt zumindest näherungsweise herauszurechnen, ist im nächsten Plo
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro 1.000 gesprochene Sätze und Jahr"
     allow="clipboard-write"
   ></iframe>
@@ -133,7 +133,7 @@ Ich vermute, dass der ein oder andere Leser an dieser Stelle bereits eine recht 
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe nach Partei und Jahr"
     allow="clipboard-write"
   ></iframe>
@@ -155,7 +155,7 @@ Da sich mit Bundestagswahlen allerdings auch die Größen der einzelnen Fraktion
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro Sitz nach Partei und Jahr"
     allow="clipboard-write"
   ></iframe>
@@ -167,7 +167,7 @@ Wie viel die Fraktionsgröße bei einem solchen Vergleich ausmacht, zeigt sich b
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe nach Partei in der 21. Wahlperiode"
     allow="clipboard-write"
   ></iframe>
@@ -181,7 +181,7 @@ Allerdings hat die AfD auch beinahe doppelt so viele Abgeordnete wie die Grünen
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;normalize_seats=1&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;normalize_seats=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro Sitz nach Partei in der 21. Wahlperiode"
     allow="clipboard-write"
   ></iframe>
@@ -199,7 +199,7 @@ Um dieser Frage nachzugehen, folgt hier die in meinen Augen interessanteste Graf
 
 <div class="bundestag-embed bundestag-embed--controls-open">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;period=21&amp;show_values=1&amp;controls=open&amp;options=period%2Cseats%2Csentences&amp;toggle=0&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;period=21&amp;show_values=1&amp;controls=open&amp;options=period%2Cseats%2Csentences&amp;toggle=0&amp;__theme=light"
     title="Wer ruft wem dazwischen? Interaktive Heatmap nach Wahlperiode"
     allow="clipboard-write"
   ></iframe>
@@ -221,7 +221,7 @@ Während ein Regierungswechsel üblicherweise mit einer Veränderung der persone
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=relations-over-time&amp;direction=from&amp;focus=FDP&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE&amp;aggregation=week&amp;chart=area&amp;metric=share&amp;start=2024-09-01&amp;end=2024-12-31&amp;events=1&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=relations-over-time&amp;direction=from&amp;focus=FDP&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE&amp;aggregation=week&amp;chart=area&amp;metric=share&amp;start=2024-09-01&amp;end=2024-12-31&amp;events=1&amp;controls=hidden&amp;__theme=light"
     title="Wem ruft die FDP dazwischen? September bis Dezember 2024"
     allow="clipboard-write"
   ></iframe>
@@ -236,7 +236,7 @@ Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beo
   <figure class="bundestag-embed">
     <figcaption>01.09.2024–05.11.2024</figcaption>
     <iframe
-      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-09-01&amp;end=2024-11-05&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
+      data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-09-01&amp;end=2024-11-05&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
       title="Wer unterbricht wen? 01.09.2024–05.11.2024"
       allow="clipboard-write"
     ></iframe>
@@ -244,7 +244,7 @@ Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beo
   <figure class="bundestag-embed">
     <figcaption>07.11.2024–31.12.2024</figcaption>
     <iframe
-      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-11-07&amp;end=2024-12-31&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
+      data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-11-07&amp;end=2024-12-31&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
       title="Wer unterbricht wen? 07.11.2024–31.12.2024"
       allow="clipboard-write"
     ></iframe>
@@ -270,7 +270,7 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;period=21&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;period=21&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen in der 21. Wahlperiode"
     allow="clipboard-write"
   ></iframe>
@@ -280,7 +280,7 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
   <div class="bundestag-embed-preview">
     <iframe
       inert
-      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;period=21&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+      data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;period=21&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
       title="Zwischenrufe einzelner Abgeordneter in der 21. Wahlperiode"
       allow="clipboard-write"
     ></iframe>
@@ -292,7 +292,7 @@ Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt
 
 <div class="bundestag-embed">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen seit März 1991"
     allow="clipboard-write"
   ></iframe>
@@ -302,7 +302,7 @@ Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt
   <div class="bundestag-embed-preview">
     <iframe
       inert
-      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;start=1991-03-12&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+      data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;start=1991-03-12&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
       title="Zwischenrufe einzelner Abgeordneter seit März 1991"
       allow="clipboard-write"
     ></iframe>
@@ -349,7 +349,7 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
 
 <div class="bundestag-embed bundestag-embed--current">
   <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=current&amp;plot=daily&amp;examples=1&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=current&amp;plot=daily&amp;examples=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro Protokolltag und Fraktion in den letzten 30 Tagen und ausgewählte Zwischenrufe"
     allow="clipboard-write"
   ></iframe>
@@ -358,6 +358,36 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
 <script>
   (() => {
     const spaceOrigin = "https://stellamo-bundestag-stats.hf.space";
+
+    // Load the embeds from top to bottom, a few at a time, once the page is visible.
+    const parallelLoads = 2;
+    const maxWait = 8000;
+    const waiting = [...document.querySelectorAll(".bundestag-embed iframe[data-src]")];
+    const loading = new Map();
+
+    const loadNext = () => {
+      while (loading.size < parallelLoads && waiting.length) {
+        const iframe = waiting.shift();
+        loading.set(
+          iframe,
+          setTimeout(() => finishLoading(iframe), maxWait),
+        );
+        iframe.src = iframe.dataset.src;
+      }
+    };
+
+    const finishLoading = (iframe) => {
+      if (!loading.has(iframe)) return;
+      clearTimeout(loading.get(iframe));
+      loading.delete(iframe);
+      loadNext();
+    };
+
+    const startWhenVisible = () => {
+      if (document.visibilityState !== "visible") return;
+      document.removeEventListener("visibilitychange", startWhenVisible);
+      loadNext();
+    };
 
     document.querySelectorAll(".bundestag-embed-toggle").forEach((button) => {
       button.addEventListener("click", () => {
@@ -381,8 +411,12 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
       );
       if (!iframe) return;
 
+      finishLoading(iframe);
       iframe.style.minHeight = "0";
       iframe.style.height = `${Math.min(height, 2200)}px`;
     });
+
+    document.addEventListener("visibilitychange", startWhenVisible);
+    startWhenVisible();
   })();
 </script>
