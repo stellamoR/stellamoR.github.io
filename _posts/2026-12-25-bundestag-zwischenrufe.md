@@ -25,6 +25,25 @@ date: 2026-12-25
     min-height: 420px;
   }
 
+  .bundestag-embed--collapsed .bundestag-embed-preview {
+    max-height: 135px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 45%, transparent);
+    mask-image: linear-gradient(#000 45%, transparent);
+  }
+
+  .bundestag-embed-toggle {
+    display: block;
+    margin: 0.5rem auto 0;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid #d5d9df;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
   .bundestag-embed-pair {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -62,13 +81,6 @@ date: 2026-12-25
 </style>
 
 
-Vor etwas über zwei Jahren habe ich im Rahmen eines Uniprojekts damit angefangen, die Zwischenrufe im Bundestag auszuwerten. Seitdem steht die Veröffentlichung der Ergebnisse auf meiner mehr oder weniger gut gepflegten To-do-Liste und wurde schon öfter von mir aufgeschoben.
-Wie sich herausgestellt hat, hatte diese Verzögerung allerdings auch einen gewissen Vorteil, da sie interessanteres Material zur Analyse geliefert hat. In der Zwischenzeit ist unter anderem die Ampelkoalition zerbrochen, es wurde eine neue Bundesregierung gebildet und die Unionsfraktion hat ihre Begeisterung für Zwischenrufe verloren.
-
-Aber alles der Reihe nach.
-
-
-## Zwischenrufe im Zeitverlauf
 
 Wer hin und wieder bei [Best of Bundestag](https://www.youtube.com/@BestofBundestag) vorbeischaut, könnte durchaus den Eindruck gewinnen, dass man im Deutschen Bundestag schon einmal etwas respektvoller miteinander umgegangen ist.
 Nun ist ein YouTube-Kanal, der von unterhaltsamen Ausschnitten parlamentarischer Debatten lebt, keine gute Datengrundlage, um diese Vermutung einer Verrohung der Debattenkultur zu überprüfen.
@@ -77,6 +89,7 @@ So lassen sich (zugegeben, mit ein bisschen Bastelarbeit) auch Zwischenrufe - al
 In meinen Analysen sind so mittlerweile über 700.000 Zwischenrufe aus mehr als 35 Jahren Bundestagsgeschichte zusammengekommen.
 
 
+## Zwischenrufe im Zeitverlauf
 
 Die erste und vermutlich naheliegendste Frage, die sich mit diesen Daten beantworten lässt, ist, ob im Bundestag heute eigentlich häufiger dazwischengerufen wird als noch vor 20 oder 30 Jahren.
 
@@ -126,19 +139,11 @@ Zumindest für die Jahre 2022 bis 2024 war es allerdings die Unionsfraktion, die
 
 Wie eingangs bereits erwähnt, hat die Begeisterung der Union für diese Form der parlamentarischen Beteiligung mit dem Regierungswechsel 2025 allerdings erheblich nachgelassen.
 Bei den Grünen lässt sich ungefähr zur selben Zeit die gegenteilige Entwicklung beobachten.
-Es ist also naheliegend, dass Parteien in der Opposition eher etwas lauter sind als die Regierungsparteien. Aber geben die Daten das her?
 
 ## Macht Regieren leise?
 
-<div class="bundestag-embed">
-  <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-share&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
-    title="Parteianteile an den Zwischenrufen pro Jahr"
-    allow="clipboard-write"
-  ></iframe>
-</div>
-
-In diesem Diagramm lässt sich genau das erkennen.
+Es ist also naheliegend, dass Parteien in der Opposition eher etwas lauter sind als die Regierungsparteien. 
+Geht man in der obigen Grafik ein paar Regierungswechsel zurück, so lässt sich dieses Phänomen durchaus öfter erkennen.
 So steigt beispielsweise der Anteil der Union an den Zwischenrufen mit dem Regierungsantritt von Rot-Grün 1998 deutlich an und geht mit ihrer Rückkehr in die Bundesregierung 2005 wieder zurück.
 Ähnliches lässt sich für die SPD während ihrer Zeit in der Opposition zwischen 2009 und 2013 beobachten.
 
@@ -151,8 +156,6 @@ Da sich mit Bundestagswahlen allerdings auch die Größen der einzelnen Fraktion
     allow="clipboard-write"
   ></iframe>
 </div>
-
-
 
 Auch nach Berücksichtigung der Fraktionsgrößen lässt sich dieser Zusammenhang noch recht gut erkennen.
 
@@ -198,7 +201,7 @@ Um dieser Frage nachzugehen, folgt hier die in meinen Augen interessanteste Graf
   ></iframe>
 </div>
 
-Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal zur vergangenen Legislaturperiode wechselt. Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
+Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal zur vergangenen Legislaturperiode wechselt (_2021-2025 (20. Bundestag)_). Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
 
 
 Während beispielsweise die Union in der vergangenen Legislaturperiode der SPD noch häufiger dazwischengerufen hat als jeder anderen Fraktion, ist die SPD mittlerweile diejenige Fraktion, der die Union am seltensten dazwischenruft.
@@ -206,7 +209,7 @@ Während beispielsweise die Union in der vergangenen Legislaturperiode der SPD n
 
 ## Das Ende der Ampel
 
-Was man der Grafik allerdings nicht ansieht, ist, dass die FDP die letzten Monate der 20. Legislaturperiode bereits in der Opposition verbracht hat.
+Was man der vorigen Grafik allerdings nicht ansieht, ist, dass die FDP die letzten Monate der 20. Legislaturperiode bereits in der Opposition verbracht hat.
 
 
 Für unsere Auswertung ist das allerdings ein Glückstreffer.
@@ -221,9 +224,7 @@ Während ein Regierungswechsel üblicherweise mit einer Veränderung der persone
 </div>
 
 Hier kann man erkennen, wie schnell sich die FDP mit ihrer neuen parlamentarischen Rolle arrangiert hat.
-Wenn die FDP in den vier betrachteten Sitzungswochen vor dem Ampelbruch dazwischengerufen hat, stand insgesamt in mehr als der Hälfte der Fälle jemand von der Union am Rednerpult.
-
-An den ersten beiden Sitzungstagen nach dem Ampelbruch hat die FDP insgesamt 44-mal dazwischengerufen, davon 30-mal bei Redebeiträgen von SPD und Grünen und genau einmal bei einem Redebeitrag der Union.
+Wenn die FDP in den vier betrachteten Sitzungswochen vor dem Ampelbruch dazwischengerufen hat, stand insgesamt in mehr als der Hälfte der Fälle jemand von der Union am Rednerpult. An den ersten beiden Sitzungstagen nach dem Ampelbruch hat die FDP insgesamt allerdings 30 ihrer 44 Zwischenrufe bei der SPD und Grünen abgelassen, und nur einen einzigen Zwischenruf bei einem Redebeitrag der Union getätigt.
 
 Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beobachten.
 
@@ -256,7 +257,7 @@ Wie sich das im Einzelnen anhört, lässt sich beispielsweise im Plenarprotokoll
 [Plenarprotokoll 20/207, S. 82](https://dserver.bundestag.de/btp/20/20207.pdf#page=82)
 
 
-## Wer ruft eigentlich am häufigsten dazwischen?
+## Wer ruft eigentlich in dieser Bundestagsperiode am häufigsten dazwischen?
 
 Jetzt haben wir uns angesehen, wie häufig der durchschnittliche Abgeordnete einer Fraktion dazwischenruft, haben aber noch nicht untersucht, wie repräsentativ dieser Durchschnitt für die einzelnen Abgeordneten der jeweiligen Fraktion ist.
 
@@ -271,15 +272,19 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
   ></iframe>
 </div>
 
-<div class="bundestag-embed bundestag-embed--controls-open">
-  <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;period=21&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
-    title="Zwischenrufe einzelner Abgeordneter in der 21. Wahlperiode"
-    allow="clipboard-write"
-  ></iframe>
+<div class="bundestag-embed bundestag-embed--controls-open bundestag-embed--collapsed">
+  <div class="bundestag-embed-preview">
+    <iframe
+      inert
+      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;period=21&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+      title="Zwischenrufe einzelner Abgeordneter in der 21. Wahlperiode"
+      allow="clipboard-write"
+    ></iframe>
+  </div>
+  <button type="button" class="bundestag-embed-toggle" aria-expanded="false">Mehr anzeigen</button>
 </div>
 
-Aus gegebenem Anlass habe ich außerdem noch eine ewige Bestenliste erstellt, wobei sich die Ewigkeit in diesem Fall aus technischen Gründen auf den Zeitraum seit März 1991 beschränkt.
+Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt, wobei sich die Ewigkeit in diesem Fall aus technischen Gründen auf den Zeitraum seit März 1991 beschränkt.
 
 <div class="bundestag-embed">
   <iframe
@@ -289,12 +294,16 @@ Aus gegebenem Anlass habe ich außerdem noch eine ewige Bestenliste erstellt, wo
   ></iframe>
 </div>
 
-<div class="bundestag-embed bundestag-embed--controls-open">
-  <iframe
-    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;start=1991-03-12&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
-    title="Zwischenrufe einzelner Abgeordneter seit März 1991"
-    allow="clipboard-write"
-  ></iframe>
+<div class="bundestag-embed bundestag-embed--controls-open bundestag-embed--collapsed">
+  <div class="bundestag-embed-preview">
+    <iframe
+      inert
+      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;start=1991-03-12&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+      title="Zwischenrufe einzelner Abgeordneter seit März 1991"
+      allow="clipboard-write"
+    ></iframe>
+  </div>
+  <button type="button" class="bundestag-embed-toggle" aria-expanded="false">Mehr anzeigen</button>
 </div>
 
 Fairerweise sollte man hier anmerken, dass eine langjährige Mitgliedschaft im Bundestag natürlich eine hohe Platzierung in dieser Liste erleichtert.
@@ -345,6 +354,17 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
 <script>
   (() => {
     const spaceOrigin = "https://stellamo-bundestag-stats.hf.space";
+
+    document.querySelectorAll(".bundestag-embed-toggle").forEach((button) => {
+      button.addEventListener("click", () => {
+        const embed = button.closest(".bundestag-embed");
+        const collapsed = embed.classList.toggle("bundestag-embed--collapsed");
+        embed.querySelector("iframe").inert = collapsed;
+        button.textContent = collapsed ? "Mehr anzeigen" : "Weniger anzeigen";
+        button.setAttribute("aria-expanded", String(!collapsed));
+        if (collapsed) embed.scrollIntoView({ block: "nearest" });
+      });
+    });
 
     window.addEventListener("message", (event) => {
       if (event.origin !== spaceOrigin || event.data?.type !== "bundestag-embed-height") return;
