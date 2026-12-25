@@ -1,0 +1,364 @@
+---
+layout: post
+title: Zwischenrufe im Bundestag
+date: 2026-12-25
+---
+
+<style>
+  .bundestag-embed {
+    margin: 1.25rem 0 2rem;
+  }
+
+  .bundestag-embed iframe {
+    display: block;
+    width: 100%;
+    min-height: 630px;
+    border: 0;
+    transition: height 180ms ease;
+  }
+
+  .bundestag-embed--controls-open iframe {
+    min-height: 900px;
+  }
+
+  .bundestag-embed--current iframe {
+    min-height: 420px;
+  }
+
+  .bundestag-embed-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .bundestag-embed-pair .bundestag-embed iframe {
+    min-height: 380px;
+  }
+
+  .bundestag-embed-pair figcaption {
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+    .bundestag-embed-pair {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .bundestag-embed iframe {
+      min-height: 700px;
+    }
+
+    .bundestag-embed--controls-open iframe {
+      min-height: 940px;
+    }
+
+    .bundestag-embed--current iframe {
+      min-height: 450px;
+    }
+  }
+</style>
+
+
+Vor etwas über zwei Jahren habe ich im Rahmen eines Uniprojekts damit angefangen, die Zwischenrufe im Bundestag auszuwerten. Seitdem steht die Veröffentlichung der Ergebnisse auf meiner mehr oder weniger gut gepflegten To-do-Liste und wurde schon öfter von mir aufgeschoben.
+Wie sich herausgestellt hat, hatte diese Verzögerung allerdings auch einen gewissen Vorteil, da sie interessanteres Material zur Analyse geliefert hat. In der Zwischenzeit ist unter anderem die Ampelkoalition zerbrochen, es wurde eine neue Bundesregierung gebildet und die Unionsfraktion hat ihre Begeisterung für Zwischenrufe verloren.
+
+Aber alles der Reihe nach.
+
+
+## Zwischenrufe im Zeitverlauf
+
+Wer hin und wieder bei [Best of Bundestag](https://www.youtube.com/@BestofBundestag) vorbeischaut, könnte durchaus den Eindruck gewinnen, dass man im Deutschen Bundestag schon einmal etwas respektvoller miteinander umgegangen ist.
+Nun ist ein YouTube-Kanal, der von unterhaltsamen Ausschnitten parlamentarischer Debatten lebt, keine gute Datengrundlage, um diese Vermutung einer Verrohung der Debattenkultur zu überprüfen.
+Glücklicherweise wird jedes Wort im Bundestag akribisch festgehalten, und das nicht nur, wenn es am Rednerpult gesprochen wird.
+So lassen sich (zugegeben, mit ein bisschen Bastelarbeit) auch Zwischenrufe - also Unterbrechungen aus dem Plenum - aus den Plenarprotokollen extrahieren.
+In meinen Analysen sind so mittlerweile über 700.000 Zwischenrufe aus mehr als 35 Jahren Bundestagsgeschichte zusammengekommen.
+
+
+
+Die erste und vermutlich naheliegendste Frage, die sich mit diesen Daten beantworten lässt, ist, ob im Bundestag heute eigentlich häufiger dazwischengerufen wird als noch vor 20 oder 30 Jahren.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
+    title="Gesamtzahl der Zwischenrufe pro Jahr"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Zumindest für die letzten Jahre scheint sich diese Vermutung recht eindeutig zu bestätigen. Besonders auffällig ist dabei der Anstieg der Zwischenrufe seit Beginn der Ampelkoalition Ende 2021.
+
+
+Nun könnte es allerdings auch sein, dass im Bundestag mittlerweile einfach mehr geredet wird. Wenn sich beispielsweise die Anzahl der jährlich gehaltenen Reden bei gleichbleibender Redelänge verdoppelt, dann wäre es eher unintuitiv, wenn sich die Anzahl der Zwischenrufe nicht ebenfalls verdoppeln würde.
+
+Um diesen Effekt zumindest näherungsweise herauszurechnen, ist im nächsten Plot die Anzahl der Zwischenrufe ins Verhältnis zur Anzahl der im jeweiligen Jahr gesprochenen Sätze gesetzt.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe pro 1.000 gesprochene Sätze und Jahr"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Aus diesem Plot lässt sich erkennen, dass die frühen 2000er-Jahre offenbar auch schon eine recht lebhafte Zeit im Bundestag waren.
+Mit knapp 110 Zwischenrufen pro 1.000 gesprochenen Sätzen im Jahr 2002 kam man dem heutigen Niveau schon recht nahe.
+
+Der Anstieg in den letzten Jahren bleibt allerdings auch nach dieser Normalisierung bestehen.
+Während 2021 noch etwa 70 Zwischenrufe auf 1.000 gesprochene Sätze kamen, waren es 2024 mit rund 130 beinahe doppelt so viele.
+
+## Wer ruft dazwischen?
+
+Ich vermute, dass der ein oder andere Leser an dieser Stelle bereits eine recht konkrete Vorstellung davon hat, welcher Fraktion wir diese Entwicklung zu verdanken haben.
+
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe nach Partei und Jahr"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Zumindest für die Jahre 2022 bis 2024 war es allerdings die Unionsfraktion, die die Redebeiträge anderer Fraktionen am meisten störte.
+
+Wie eingangs bereits erwähnt, hat die Begeisterung der Union für diese Form der parlamentarischen Beteiligung mit dem Regierungswechsel 2025 allerdings erheblich nachgelassen.
+Bei den Grünen lässt sich ungefähr zur selben Zeit die gegenteilige Entwicklung beobachten.
+Es ist also naheliegend, dass Parteien in der Opposition eher etwas lauter sind als die Regierungsparteien. Aber geben die Daten das her?
+
+## Macht Regieren leise?
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-share&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
+    title="Parteianteile an den Zwischenrufen pro Jahr"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+In diesem Diagramm lässt sich genau das erkennen.
+So steigt beispielsweise der Anteil der Union an den Zwischenrufen mit dem Regierungsantritt von Rot-Grün 1998 deutlich an und geht mit ihrer Rückkehr in die Bundesregierung 2005 wieder zurück.
+Ähnliches lässt sich für die SPD während ihrer Zeit in der Opposition zwischen 2009 und 2013 beobachten.
+
+Da sich mit Bundestagswahlen allerdings auch die Größen der einzelnen Fraktionen ändern, lohnt sich hier noch ein Blick auf die Anzahl der Zwischenrufe pro Abgeordnetem.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe pro Sitz nach Partei und Jahr"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+
+
+Auch nach Berücksichtigung der Fraktionsgrößen lässt sich dieser Zusammenhang noch recht gut erkennen.
+
+Wie viel die Fraktionsgröße bei einem solchen Vergleich ausmacht, zeigt sich besonders schön am Beispiel der aktuellen Legislaturperiode.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe nach Partei in der 21. Wahlperiode"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+
+
+Mit über 27.000 Zwischenrufen ist die AfD bislang für rund 42 Prozent aller Zwischenrufe verantwortlich und ruft damit beinahe doppelt so häufig dazwischen wie die zweitplatzierten Grünen.
+
+Allerdings hat die AfD auch beinahe doppelt so viele Abgeordnete wie die Grünen.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;normalize_seats=1&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe pro Sitz nach Partei in der 21. Wahlperiode"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Pro Abgeordnetem liegen die Grünen und die AfD nun recht nah beieinander. Deutlich größer fällt hingegen der Abstand zwischen den drei Oppositionsfraktionen und den beiden Regierungsfraktionen aus.
+
+
+## Wer ruft eigentlich wem dazwischen?
+
+Bisher waren alle Analysen darauf beschränkt, wer wie häufig dazwischenruft. Dabei kann man aus den Protokollen allerdings auch herauslesen, wer aktuell am Rednerpult steht und damit unterbrochen wird.
+
+
+Um dieser Frage nachzugehen, folgt hier die in meinen Augen interessanteste Grafik dieser Auswertung. Die Zeilen geben an, aus welcher Fraktion ein Zwischenruf stammt, die Spalten, welcher Fraktion der unterbrochene Redner angehört.
+
+<div class="bundestag-embed bundestag-embed--controls-open">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;period=21&amp;show_values=1&amp;controls=open&amp;options=period%2Cseats%2Csentences&amp;toggle=0&amp;__theme=light"
+    title="Wer ruft wem dazwischen? Interaktive Heatmap nach Wahlperiode"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal zur vergangenen Legislaturperiode wechselt. Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
+
+
+Während beispielsweise die Union in der vergangenen Legislaturperiode der SPD noch häufiger dazwischengerufen hat als jeder anderen Fraktion, ist die SPD mittlerweile diejenige Fraktion, der die Union am seltensten dazwischenruft.
+
+
+## Das Ende der Ampel
+
+Was man der Grafik allerdings nicht ansieht, ist, dass die FDP die letzten Monate der 20. Legislaturperiode bereits in der Opposition verbracht hat.
+
+
+Für unsere Auswertung ist das allerdings ein Glückstreffer.
+Während ein Regierungswechsel üblicherweise mit einer Veränderung der personellen Zusammensetzung und Größe der einzelnen Fraktionen einhergeht, können wir hier beobachten, wie sich das Zwischenrufverhalten einer Fraktion verändert, die von der Regierung in die Opposition wechselt, ohne dass zwischenzeitlich eine Bundestagswahl stattgefunden hat.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=relations-over-time&amp;direction=from&amp;focus=FDP&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE&amp;aggregation=week&amp;chart=area&amp;metric=share&amp;start=2024-09-01&amp;end=2024-12-31&amp;events=1&amp;controls=hidden&amp;__theme=light"
+    title="Wem ruft die FDP dazwischen? September bis Dezember 2024"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Hier kann man erkennen, wie schnell sich die FDP mit ihrer neuen parlamentarischen Rolle arrangiert hat.
+Wenn die FDP in den vier betrachteten Sitzungswochen vor dem Ampelbruch dazwischengerufen hat, stand insgesamt in mehr als der Hälfte der Fälle jemand von der Union am Rednerpult.
+
+An den ersten beiden Sitzungstagen nach dem Ampelbruch hat die FDP insgesamt 44-mal dazwischengerufen, davon 30-mal bei Redebeiträgen von SPD und Grünen und genau einmal bei einem Redebeitrag der Union.
+
+Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beobachten.
+
+<div class="bundestag-embed-pair">
+  <figure class="bundestag-embed">
+    <figcaption>01.09.2024–05.11.2024</figcaption>
+    <iframe
+      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-09-01&amp;end=2024-11-05&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
+      title="Wer unterbricht wen? 01.09.2024–05.11.2024"
+      allow="clipboard-write"
+    ></iframe>
+  </figure>
+  <figure class="bundestag-embed">
+    <figcaption>07.11.2024–31.12.2024</figcaption>
+    <iframe
+      src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-11-07&amp;end=2024-12-31&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
+      title="Wer unterbricht wen? 07.11.2024–31.12.2024"
+      allow="clipboard-write"
+    ></iframe>
+  </figure>
+</div>
+
+Auch SPD und Grüne halten sich bei Redebeiträgen ihrer ehemaligen Koalitionspartner nun deutlich weniger zurück, während die Union der FDP gegenüber auf einmal wesentlich wohlgesinnter geworden ist.
+
+
+Wie sich das im Einzelnen anhört, lässt sich beispielsweise im Plenarprotokoll der Sitzung vom 19. Dezember 2024 nachlesen. Während Frauke Heiligenstadt (SPD) einige Errungenschaften der vergangenen drei Regierungsjahre aufzählt und dabei unter anderem auf den Ausgleich der kalten Progression zu sprechen kommt, ergänzt der ehemalige Koalitionspartner:
+
+> Christian Dürr (FDP): Weil wir euch gezwungen haben! Natürlich! Im November noch! Weil wir euch dauernd gezwungen haben!
+
+[Plenarprotokoll 20/207, S. 82](https://dserver.bundestag.de/btp/20/20207.pdf#page=82)
+
+
+## Wer ruft eigentlich am häufigsten dazwischen?
+
+Jetzt haben wir uns angesehen, wie häufig der durchschnittliche Abgeordnete einer Fraktion dazwischenruft, haben aber noch nicht untersucht, wie repräsentativ dieser Durchschnitt für die einzelnen Abgeordneten der jeweiligen Fraktion ist.
+
+
+Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der Urheber identifizieren lässt, auch namentlich zugeordnet.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;period=21&amp;controls=hidden&amp;__theme=light"
+    title="Abgeordnete mit den meisten Zwischenrufen in der 21. Wahlperiode"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+<div class="bundestag-embed bundestag-embed--controls-open">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;period=21&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+    title="Zwischenrufe einzelner Abgeordneter in der 21. Wahlperiode"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Aus gegebenem Anlass habe ich außerdem noch eine ewige Bestenliste erstellt, wobei sich die Ewigkeit in diesem Fall aus technischen Gründen auf den Zeitraum seit März 1991 beschränkt.
+
+<div class="bundestag-embed">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
+    title="Abgeordnete mit den meisten Zwischenrufen seit März 1991"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+<div class="bundestag-embed bundestag-embed--controls-open">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=examples&amp;start=1991-03-12&amp;controls=open&amp;options=person&amp;toggle=0&amp;__theme=light"
+    title="Zwischenrufe einzelner Abgeordneter seit März 1991"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+Fairerweise sollte man hier anmerken, dass eine langjährige Mitgliedschaft im Bundestag natürlich eine hohe Platzierung in dieser Liste erleichtert.
+Nichtsdestotrotz ist Stephan Brandner (AfD) mit weitem Abstand auf dem ersten Platz, obwohl er erst seit 2017 Teil des Bundestags ist und damit im betrachteten Zeitraum nur etwa ein Drittel so viel Zeit zum Dazwischenrufen hatte wie einige der Bundestags-Veteranen, wie beispielsweise Wolfgang Schäuble (CDU) oder Gregor Gysi (Die Linke), die jeweils schon über 30 Jahre im Parlament verbrachten.
+
+
+## Was sagt das jetzt über die Debattenkultur aus?
+
+Dass im Bundestag in den letzten Jahren deutlich häufiger dazwischengerufen wurde, lässt sich anhand der Plenarprotokolle recht gut belegen. Inwieweit die Häufigkeit von Zwischenrufen allerdings ein geeignetes Maß für die Qualität parlamentarischer Debatten ist, überlasse ich dem Leser.
+
+Persönlich fand ich an der Auswertung ohnehin wesentlich interessanter, wie gut sich allein anhand der Zwischenrufe die politischen Mehrheitsverhältnisse und Koalitionen nachvollziehen lassen.
+
+Aus analytischer Sicht hat sich das zweijährige Aufschieben dieses Blogartikels also zumindest gelohnt.
+
+
+## Zum Selberstöbern
+Wer sich die Entwicklung der Zwischenrufe für eine bestimmte Legislaturperiode ansehen, die parlamentarischen Aktivitäten seines Lieblingsabgeordneten näher untersuchen oder einfach ein paar Zwischenrufe nachlesen möchte, kann das [hier](https://huggingface.co/spaces/stellamo/bundestag_stats) tun.
+
+
+
+## Randnotizen
+
+### Für technisch versierte Leser:
+
+Seit Beginn der 19. Wahlperiode (Oktober 2017) sind Zwischenrufe (und z. B. auch Beifall) in den XML-Protokollen durch eigene `<kommentar>`-Tags gekennzeichnet. Das macht die Auswertung ungemein einfacher. Davor waren sie einfach Teil des Fließtextes. Um trotzdem einen längeren Zeitraum abzudecken, werden die Zwischenrufe aus den älteren Protokollen mit einem (in der Komplexität etwas ausgearteten) RegEx direkt aus dem Fließtext extrahiert und anschließend noch einmal durch einen Namensabgleich überprüft.
+
+Vor 1991 wurde allerdings im Fließtext ein deutlich anderes Format verwendet, weshalb sich die Analyse auf die Daten ab 1991 beschränkt.
+
+### Zur Entstehung:
+
+Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine ähnliche Auswertung veröffentlicht. Diese beschränkt sich allerdings auf eine Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten etwas einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
+
+<div id="zwischenrufe-pro-1000-saetze"></div>
+
+
+## Letzte 30 Tage im Bundestag
+
+Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, findet hier eine automatisch zusammengestellte Auswahl an Zwischenrufen der letzten 30 Tage sowie eine bildliche Aufschlüsselung der Zwischenrufe nach Sitzungstag und Fraktion.
+
+<div class="bundestag-embed bundestag-embed--current">
+  <iframe
+    src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=current&amp;plot=daily&amp;examples=1&amp;controls=hidden&amp;__theme=light"
+    title="Zwischenrufe pro Protokolltag und Fraktion in den letzten 30 Tagen und ausgewählte Zwischenrufe"
+    allow="clipboard-write"
+  ></iframe>
+</div>
+
+<script>
+  (() => {
+    const spaceOrigin = "https://stellamo-bundestag-stats.hf.space";
+
+    window.addEventListener("message", (event) => {
+      if (event.origin !== spaceOrigin || event.data?.type !== "bundestag-embed-height") return;
+
+      const height = Number(event.data.height);
+      if (!Number.isFinite(height) || height < 300) return;
+
+      const iframe = [...document.querySelectorAll(".bundestag-embed iframe")].find(
+        (candidate) => candidate.contentWindow === event.source,
+      );
+      if (!iframe) return;
+
+      iframe.style.minHeight = "0";
+      iframe.style.height = `${Math.min(height, 2200)}px`;
+    });
+  })();
+</script>
