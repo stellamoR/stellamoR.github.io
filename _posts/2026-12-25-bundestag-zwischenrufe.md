@@ -321,12 +321,14 @@ Dass im Bundestag in den letzten Jahren deutlich häufiger dazwischengerufen wur
 Persönlich fand ich an der Auswertung ohnehin wesentlich interessanter, wie gut sich allein anhand der Zwischenrufe die politischen Mehrheitsverhältnisse und Koalitionen nachvollziehen lassen.
 
 
-## Zum Selberstöbern
+## Zum Selbststöbern
 Wer sich die Entwicklung der Zwischenrufe für eine bestimmte Legislaturperiode ansehen, die parlamentarischen Aktivitäten seines Lieblingsabgeordneten näher untersuchen oder einfach ein paar Zwischenrufe nachlesen möchte, kann das [hier](https://huggingface.co/spaces/stellamo/bundestag_stats) tun.
 Dort lassen sich alle hier gezeigten Grafiken (und noch ein paar zusätzliche) selbst konfigurieren.
 Je nach Darstellung können unter anderem der betrachtete Zeitraum, die Auswahl der Fraktionen und die Art der Normalisierung angepasst werden.
 
 
+
+--- 
 
 # Randnotizen
 
