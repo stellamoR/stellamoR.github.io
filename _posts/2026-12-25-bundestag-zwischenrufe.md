@@ -81,11 +81,15 @@ date: 2026-12-25
 </style>
 
 
+Dass man den Plenarprotokollen des Deutschen Bundestags entnehmen kann, wann die Ampelkoalition zerbrochen ist, dürfte die wenigsten überraschen.
+Dass das allerdings auch dann noch recht gut funktioniert, wenn man sämtliche Redebeiträge entfernt und nur die Zwischenrufe der FDP übrig lässt, ist doch noch etwas überraschender.
+Dabei muss man sich noch nicht einmal ansehen, was die FDP dazwischengerufen hat. Es reicht schon zu wissen, _wem_.
 
-Wer hin und wieder bei [Best of Bundestag](https://www.youtube.com/@BestofBundestag) vorbeischaut, könnte durchaus den Eindruck gewinnen, dass man im Deutschen Bundestag schon einmal etwas respektvoller miteinander umgegangen ist.
-Nun ist ein YouTube-Kanal, der von unterhaltsamen Ausschnitten parlamentarischer Debatten lebt, keine gute Datengrundlage, um diese Vermutung einer Verrohung der Debattenkultur zu überprüfen.
+Als ich 2024 im Rahmen eines Uniprojekts mit dieser Auswertung angefangen habe, hat mich allerdings zunächst weniger interessiert, wem die Abgeordneten dazwischenrufen, als vielmehr, wie häufig sie das tun.
+Ich wollte der Frage nachgehen, ob sich die unter anderem von der damaligen Bundestagspräsidentin [Bärbel Bas beklagte Verrohung der Debattenkultur](https://www.tagesschau.de/inland/baerbel-bas-debattenkultur-100.html) im Bundestag auch anhand der Häufigkeit messen lässt, mit der sich die Abgeordneten gegenseitig ins Wort fallen.
+
 Glücklicherweise wird jedes Wort im Bundestag akribisch festgehalten, und das nicht nur, wenn es am Rednerpult gesprochen wird.
-So lassen sich (zugegeben, mit ein bisschen Bastelarbeit) auch Zwischenrufe - also Unterbrechungen aus dem Plenum - aus den Plenarprotokollen extrahieren.
+So lassen sich auch Zwischenrufe - also Unterbrechungen aus dem Plenum - aus den Plenarprotokollen extrahieren.
 In meinen Analysen sind so mittlerweile über 700.000 Zwischenrufe aus mehr als 35 Jahren Bundestagsgeschichte zusammengekommen.
 
 
@@ -316,23 +320,23 @@ Dass im Bundestag in den letzten Jahren deutlich häufiger dazwischengerufen wur
 
 Persönlich fand ich an der Auswertung ohnehin wesentlich interessanter, wie gut sich allein anhand der Zwischenrufe die politischen Mehrheitsverhältnisse und Koalitionen nachvollziehen lassen.
 
-Aus analytischer Sicht hat sich das zweijährige Aufschieben dieses Blogartikels also zumindest gelohnt.
-
 
 ## Zum Selberstöbern
 Wer sich die Entwicklung der Zwischenrufe für eine bestimmte Legislaturperiode ansehen, die parlamentarischen Aktivitäten seines Lieblingsabgeordneten näher untersuchen oder einfach ein paar Zwischenrufe nachlesen möchte, kann das [hier](https://huggingface.co/spaces/stellamo/bundestag_stats) tun.
+Dort lassen sich alle hier gezeigten Grafiken (und noch ein paar zusätzliche) selbst konfigurieren.
+Je nach Darstellung können unter anderem der betrachtete Zeitraum, die Auswahl der Fraktionen und die Art der Normalisierung angepasst werden.
 
 
 
-## Randnotizen
+# Randnotizen
 
-### Für technisch versierte Leser:
+## Für technisch versierte Leser:
 
 Seit Beginn der 19. Wahlperiode (Oktober 2017) sind Zwischenrufe (und z. B. auch Beifall) in den XML-Protokollen durch eigene `<kommentar>`-Tags gekennzeichnet. Das macht die Auswertung ungemein einfacher. Davor waren sie einfach Teil des Fließtextes. Um trotzdem einen längeren Zeitraum abzudecken, werden die Zwischenrufe aus den älteren Protokollen mit einem (in der Komplexität etwas ausgearteten) RegEx direkt aus dem Fließtext extrahiert und anschließend noch einmal durch einen Namensabgleich überprüft.
 
 Vor 1991 wurde allerdings im Fließtext ein deutlich anderes Format verwendet, weshalb sich die Analyse auf die Daten ab 1991 beschränkt.
 
-### Zur Entstehung:
+## Zur Entstehung:
 
 Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine ähnliche Auswertung veröffentlicht. Diese beschränkt sich allerdings auf eine Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten etwas einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
 
