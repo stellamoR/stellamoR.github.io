@@ -65,7 +65,7 @@ Sehen wir uns also erst einmal den allgemeinen Trend der Zwischenrufe an. Haben 
 
 _Die relative Anzahl, normalisiert nach insgesamt gesprochenen Sätzen wird [hier](#zwischenrufe-pro-1000-saetze) besprochen_
 
-// TODO nimmt zu sagen
+// TODO nimmt zu
 
 Wir konnten jetzt sehen, dass die Gesamtanzahl der Zwischenrufe gestiegen ist, aber welche Partei ist denn jetzt für diese verantwortlich?
 
