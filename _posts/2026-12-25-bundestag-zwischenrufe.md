@@ -288,6 +288,9 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
   <button type="button" class="bundestag-embed-toggle" aria-expanded="false">Mehr anzeigen</button>
 </div>
 
+Wir sehen, dass Stephan Brandner (AfD) das Ranking unangefochten anführt. Auch Plätze zwei bis fünf gehen an seine Fraktionskollegen, bevor mit Britta Haßelmann (Grüne) auf Platz sechs die erste Abgeordnete einer anderen Fraktion folgt.
+
+
 Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt, wobei sich die Ewigkeit in diesem Fall aus technischen Gründen auf den Zeitraum seit März 1991 beschränkt.
 
 <div class="bundestag-embed">
