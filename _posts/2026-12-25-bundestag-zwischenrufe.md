@@ -91,7 +91,7 @@ Ich wollte der Frage nachgehen, ob sich die unter anderem von der damaligen Bund
 Glücklicherweise wird jedes Wort im Bundestag akribisch festgehalten, und das nicht nur, wenn es am Rednerpult gesprochen wird.
 So lassen sich auch Zwischenrufe - also Unterbrechungen aus dem Plenum - aus den Plenarprotokollen extrahieren.
 In meinen Analysen sind so mittlerweile über 700.000 Zwischenrufe aus mehr als 35 Jahren Bundestagsgeschichte zusammengekommen.
-
+f
 
 ## Zwischenrufe im Zeitverlauf
 
@@ -340,15 +340,26 @@ Je nach Darstellung können unter anderem der betrachtete Zeitraum, die Auswahl 
 ## Für technisch versierte Leser:
 
 Seit Beginn der 19. Wahlperiode (Oktober 2017) sind Zwischenrufe (und z. B. auch Beifall) in den XML-Protokollen durch eigene `<kommentar>`-Tags gekennzeichnet. Das macht die Auswertung ungemein einfacher. Davor waren sie einfach Teil des Fließtextes. Um trotzdem einen längeren Zeitraum abzudecken, werden die Zwischenrufe aus den älteren Protokollen mit einem (in der Komplexität etwas ausgearteten) RegEx direkt aus dem Fließtext extrahiert und anschließend noch einmal durch einen Namensabgleich überprüft.
+Neu veröffentlichte Fließtexte werden tagesaktuell (jeweils Bereitstellung per API) und automatisiert eingearbeitet.
 
 Vor 1991 wurde allerdings im Fließtext ein deutlich anderes Format verwendet, weshalb sich die Analyse auf die Daten ab 1991 beschränkt.
 
 ## Zur Entstehung:
 
-Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine ähnliche Auswertung veröffentlicht. Diese beschränkt sich allerdings auf eine Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten etwas einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
+Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine ähnliche Auswertung veröffentlicht. Diese beschränkt sich allerdings nur auf die aktuellste Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
 
 <div id="zwischenrufe-pro-1000-saetze"></div>
 
+## Mögliche Fehler
+
+Die Zwischenrufe werden aus den Volltexten des DIP (Dokumentations- und Informationssystem für Parlamentsmaterialien) extrahiert. Ihre Qualität hängt daher von der Vollständigkeit und Korrektheit dieser Texte ab. Während der Entwicklung sind unter anderem folgende Fehler aufgefallen:
+
+- fehlerhaft eingescannte Dokumente
+- fehlende Klammern um Parteinamen
+- vollständig fehlende Zwischenrufe im Fließtext
+
+Die fehlenden Zwischenrufe zeigten sich im Vergleich mit der angereicherten XML-Version, die erst ab der 19. Wahlperiode verfügbar ist. 
+Der weitaus größte Teil der Dokumente ist allerdings nicht mit Fehlern behaftet, die allgemeinen Trends bleiben also bestehen. 
 
 ## Letzte 30 Tage im Bundestag
 
