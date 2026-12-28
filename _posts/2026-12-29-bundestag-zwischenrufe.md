@@ -17,6 +17,14 @@ date: 2026-12-29
     transition: height 180ms ease;
   }
 
+  .bundestag-chart {
+    box-sizing: content-box;
+    overflow: hidden;
+    border: 1px solid #e4e4e7;
+    border-radius: 4px;
+    background: #fff;
+  }
+
   .bundestag-embed--controls-open iframe {
     min-height: 900px;
   }
@@ -98,6 +106,7 @@ Die erste und vermutlich naheliegendste Frage, die sich mit diesen Daten beantwo
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="total"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
     title="Gesamtzahl der Zwischenrufe pro Jahr"
     allow="clipboard-write"
@@ -113,6 +122,7 @@ Um diesen Effekt zumindest näherungsweise herauszurechnen, ist im nächsten Plo
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="total-per-sentences"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-total&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro 1.000 gesprochene Sätze und Jahr"
     allow="clipboard-write"
@@ -132,6 +142,7 @@ Ich vermute, dass der ein oder andere Leser an dieser Stelle bereits eine recht 
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="parties"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe nach Partei und Jahr"
     allow="clipboard-write"
@@ -154,6 +165,7 @@ Da sich mit Bundestagswahlen allerdings auch die Größen der einzelnen Fraktion
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="parties-per-seat"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=timeline&amp;plot=interruptions-by-party&amp;start_year=1991&amp;end_year=2026&amp;normalize=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro Sitz nach Partei und Jahr"
     allow="clipboard-write"
@@ -166,6 +178,7 @@ Wie viel die Fraktionsgröße bei einem solchen Vergleich ausmacht, zeigt sich b
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="period-parties"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe nach Partei in der 21. Wahlperiode"
     allow="clipboard-write"
@@ -180,6 +193,7 @@ Allerdings hat die AfD auch beinahe doppelt so viele Abgeordnete wie die Grünen
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="period-parties-per-seat"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=interruptions-by-party&amp;period=21&amp;normalize_seats=1&amp;controls=hidden&amp;__theme=light"
     title="Zwischenrufe pro Sitz nach Partei in der 21. Wahlperiode"
     allow="clipboard-write"
@@ -220,6 +234,7 @@ Während ein Regierungswechsel üblicherweise mit einer Veränderung der persone
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="fdp-relations"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=relations-over-time&amp;direction=from&amp;focus=FDP&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE&amp;aggregation=week&amp;chart=area&amp;metric=share&amp;start=2024-09-01&amp;end=2024-12-31&amp;events=1&amp;controls=hidden&amp;__theme=light"
     title="Wem ruft die FDP dazwischen? September bis Dezember 2024"
     allow="clipboard-write"
@@ -235,6 +250,7 @@ Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beo
   <figure class="bundestag-embed">
     <figcaption>01.09.2024–05.11.2024</figcaption>
     <iframe
+      data-plot="heatmap-before"
       data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-09-01&amp;end=2024-11-05&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
       title="Wer unterbricht wen? 01.09.2024–05.11.2024"
       allow="clipboard-write"
@@ -243,6 +259,7 @@ Interessanterweise lässt sich diese Entwicklung auch in die andere Richtung beo
   <figure class="bundestag-embed">
     <figcaption>07.11.2024–31.12.2024</figcaption>
     <iframe
+      data-plot="heatmap-after"
       data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=relationships&amp;plot=heatmap&amp;start=2024-11-07&amp;end=2024-12-31&amp;parties=CDU%2FCSU%2CSPD%2CGR%C3%9CNE%2CFDP%2CAfD&amp;normalize_sentences=1&amp;show_values=1&amp;color_max=90&amp;controls=hidden&amp;__theme=light"
       title="Wer unterbricht wen? 07.11.2024–31.12.2024"
       allow="clipboard-write"
@@ -267,6 +284,7 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="ranking-period"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=lollipop&amp;period=21&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen in der 21. Wahlperiode"
     allow="clipboard-write"
@@ -292,6 +310,7 @@ Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt
 
 <div class="bundestag-embed">
   <iframe
+    data-plot="ranking-all"
     data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=lollipop&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen seit März 1991"
     allow="clipboard-write"
@@ -373,11 +392,12 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
 <script>
   (() => {
     const spaceOrigin = "https://stellamo-bundestag-stats.hf.space";
+    const staticCharts = "https://stellamor.github.io/bundestag_zwischenrufe/embeds.js";
 
-    // Load the embeds from top to bottom, a few at a time, once the page is visible.
+    // Load the interactive embeds from top to bottom, a few at a time, once the page is visible.
     const parallelLoads = 2;
     const maxWait = 8000;
-    const waiting = [...document.querySelectorAll(".bundestag-embed iframe[data-src]")];
+    const waiting = [...document.querySelectorAll(".bundestag-embed iframe[data-src]:not([data-plot])")];
     const loading = new Map();
 
     const loadNext = () => {
@@ -396,6 +416,43 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
       clearTimeout(loading.get(iframe));
       loading.delete(iframe);
       loadNext();
+    };
+
+    // Charts without controls are prerendered. Without those files, their embeds are used instead.
+    const loadStaticCharts = async () => {
+      await new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = staticCharts;
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.append(script);
+      });
+      return window.bundestagCharts.load();
+    };
+
+    const showStaticCharts = async () => {
+      const iframes = [...document.querySelectorAll(".bundestag-embed iframe[data-plot]")];
+      let charts;
+      try {
+        charts = await Promise.race([
+          loadStaticCharts(),
+          new Promise((_, reject) => setTimeout(reject, 10000)),
+        ]);
+      } catch {
+        charts = { has: () => false };
+      }
+      const missing = iframes.filter((iframe) => !charts.has(iframe.dataset.plot));
+      iframes.forEach((iframe) => {
+        if (missing.includes(iframe)) return;
+        const chart = document.createElement("div");
+        chart.className = "bundestag-chart";
+        chart.setAttribute("role", "group");
+        chart.setAttribute("aria-label", iframe.title);
+        iframe.replaceWith(chart);
+        charts.show(chart, iframe.dataset.plot);
+      });
+      waiting.unshift(...missing);
+      if (document.visibilityState === "visible") loadNext();
     };
 
     const startWhenVisible = () => {
@@ -433,5 +490,6 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
 
     document.addEventListener("visibilitychange", startWhenVisible);
     startWhenVisible();
+    showStaticCharts();
   })();
 </script>
