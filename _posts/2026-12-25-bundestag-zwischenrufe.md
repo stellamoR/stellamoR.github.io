@@ -82,16 +82,15 @@ date: 2026-12-25
 
 
 Dass man den Plenarprotokollen des Deutschen Bundestags entnehmen kann, wann die Ampelkoalition zerbrochen ist, dürfte die wenigsten überraschen.
-Dass das allerdings auch dann noch recht gut funktioniert, wenn man sämtliche Redebeiträge entfernt und nur die Zwischenrufe der FDP übrig lässt, ist doch noch etwas überraschender.
+Dass das allerdings auch dann noch gut funktioniert, wenn man sämtliche Redebeiträge entfernt und nur die Zwischenrufe der FDP übrig lässt, ist doch noch etwas überraschender.
 Dabei muss man sich noch nicht einmal ansehen, was die FDP dazwischengerufen hat. Es reicht schon zu wissen, _wem_.
 
 Als ich 2024 im Rahmen eines Uniprojekts mit dieser Auswertung angefangen habe, hat mich allerdings zunächst weniger interessiert, wem die Abgeordneten dazwischenrufen, als vielmehr, wie häufig sie das tun.
-Ich wollte der Frage nachgehen, ob sich die unter anderem von der damaligen Bundestagspräsidentin [Bärbel Bas beklagte Verrohung der Debattenkultur](https://www.tagesschau.de/inland/baerbel-bas-debattenkultur-100.html) im Bundestag auch anhand der Häufigkeit messen lässt, mit der sich die Abgeordneten gegenseitig ins Wort fallen.
+Ich wollte der Frage nachgehen, ob sich die unter anderem von der [damaligen Bundestagspräsidentin Bärbel Bas beklagte Verrohung der Debattenkultur](https://www.tagesschau.de/inland/baerbel-bas-debattenkultur-100.html) im Bundestag auch anhand der Häufigkeit messen lässt, mit der sich die Abgeordneten gegenseitig ins Wort fallen.
 
 Glücklicherweise wird jedes Wort im Bundestag akribisch festgehalten, und das nicht nur, wenn es am Rednerpult gesprochen wird.
 So lassen sich auch Zwischenrufe - also Unterbrechungen aus dem Plenum - aus den Plenarprotokollen extrahieren.
 In meinen Analysen sind so mittlerweile über 700.000 Zwischenrufe aus mehr als 35 Jahren Bundestagsgeschichte zusammengekommen.
-f
 
 ## Zwischenrufe im Zeitverlauf
 
@@ -108,7 +107,7 @@ Die erste und vermutlich naheliegendste Frage, die sich mit diesen Daten beantwo
 Zumindest für die letzten Jahre scheint sich diese Vermutung recht eindeutig zu bestätigen. Besonders auffällig ist dabei der Anstieg der Zwischenrufe seit Beginn der Ampelkoalition Ende 2021.
 
 
-Nun könnte es allerdings auch sein, dass im Bundestag mittlerweile einfach mehr geredet wird. Wenn sich beispielsweise die Anzahl der jährlich gehaltenen Reden bei gleichbleibender Redelänge verdoppelt, dann wäre es eher unintuitiv, wenn sich die Anzahl der Zwischenrufe nicht ebenfalls verdoppeln würde.
+Nun könnte es allerdings auch sein, dass im Bundestag mittlerweile einfach mehr geredet wird. Eine Verdopplung der gesamten Redezeit würde bei gleichbleibendem Zwischenrufverhalten der Abgeordneten schließlich auch eine Verdopplung der Zwischenrufe erwarten lassen.
 
 Um diesen Effekt zumindest näherungsweise herauszurechnen, ist im nächsten Plot die Anzahl der Zwischenrufe ins Verhältnis zur Anzahl der im jeweiligen Jahr gesprochenen Sätze gesetzt.
 
@@ -120,11 +119,11 @@ Um diesen Effekt zumindest näherungsweise herauszurechnen, ist im nächsten Plo
   ></iframe>
 </div>
 
-Aus diesem Plot lässt sich erkennen, dass die frühen 2000er-Jahre offenbar auch schon eine recht lebhafte Zeit im Bundestag waren.
-Mit knapp 110 Zwischenrufen pro 1.000 gesprochenen Sätzen im Jahr 2002 kam man dem heutigen Niveau schon recht nahe.
+Aus diesem Plot lässt sich erkennen, dass es im Bundestag offenbar auch Anfang der 2000er-Jahre schon lebhaft zuging.
+Mit circa 107 Zwischenrufen pro 1.000 gesprochenen Sätzen im Jahr 2002 kam man dem heutigen Niveau schon recht nahe.
 
 Der Anstieg in den letzten Jahren bleibt allerdings auch nach dieser Normalisierung bestehen.
-Während 2021 noch etwa 70 Zwischenrufe auf 1.000 gesprochene Sätze kamen, waren es 2024 mit rund 130 beinahe doppelt so viele.
+Während 2021 noch etwa 69 Zwischenrufe auf 1.000 gesprochene Sätze kamen, waren es 2024 mit rund 130 beinahe doppelt so viele.
 
 ## Wer ruft dazwischen?
 
@@ -175,7 +174,7 @@ Wie viel die Fraktionsgröße bei einem solchen Vergleich ausmacht, zeigt sich b
 
 
 
-Mit über 27.000 Zwischenrufen ist die AfD bislang für rund 42 Prozent aller Zwischenrufe verantwortlich und ruft damit beinahe doppelt so häufig dazwischen wie die zweitplatzierten Grünen.
+Mit über 27.000 Zwischenrufen in der aktuellen Wahlperiode ist die AfD bislang für rund 42 Prozent aller Zwischenrufe verantwortlich und ruft damit beinahe doppelt so häufig dazwischen wie die zweitplatzierten Grünen. (Dezember 2026)
 
 Allerdings hat die AfD auch beinahe doppelt so viele Abgeordnete wie die Grünen.
 
@@ -205,7 +204,7 @@ Um dieser Frage nachzugehen, folgt hier die in meinen Augen interessanteste Graf
   ></iframe>
 </div>
 
-Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal zur vergangenen Legislaturperiode wechselt (_2021-2025 (20. Bundestag)_). Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
+Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal von der aktuellen (_2025-2029 (20. Bundestag)_) zur vergangenen Legislaturperiode wechselt (_2021-2025 (20. Bundestag)_). Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
 
 
 Während beispielsweise die Union in der vergangenen Legislaturperiode der SPD noch häufiger dazwischengerufen hat als jeder anderen Fraktion, ist die SPD mittlerweile diejenige Fraktion, der die Union am seltensten dazwischenruft.
@@ -264,13 +263,11 @@ Wie sich das im Einzelnen anhört, lässt sich beispielsweise im Plenarprotokoll
 ## Wer ruft eigentlich in dieser Bundestagsperiode am häufigsten dazwischen?
 
 Jetzt haben wir uns angesehen, wie häufig der durchschnittliche Abgeordnete einer Fraktion dazwischenruft, haben aber noch nicht untersucht, wie repräsentativ dieser Durchschnitt für die einzelnen Abgeordneten der jeweiligen Fraktion ist.
-
-
 Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der Urheber identifizieren lässt, auch namentlich zugeordnet.
 
 <div class="bundestag-embed">
   <iframe
-    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;period=21&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=lollipop&amp;period=21&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen in der 21. Wahlperiode"
     allow="clipboard-write"
   ></iframe>
@@ -288,14 +285,14 @@ Glücklicherweise werden Zwischenrufe in den Plenarprotokollen, sofern sich der 
   <button type="button" class="bundestag-embed-toggle" aria-expanded="false">Mehr anzeigen</button>
 </div>
 
-Wir sehen, dass Stephan Brandner (AfD) das Ranking unangefochten anführt. Auch Plätze zwei bis fünf gehen an seine Fraktionskollegen, bevor mit Britta Haßelmann (Grüne) auf Platz sechs die erste Abgeordnete einer anderen Fraktion folgt.
+Wir sehen, dass Stephan Brandner (AfD) das Ranking unangefochten anführt. Auch Plätze zwei bis sechs gehen an seine Fraktionskollegen, bevor mit Britta Haßelmann (Grüne) auf Platz sechs die erste Abgeordnete einer anderen Fraktion folgt. (Stand 28.12.2026; die Abbildung wird fortlaufend aktualisiert, das angezeigte Ranking kann sich also ändern)
 
 
 Aus gegebenem Anlass habe ich außerdem noch eine **ewige** Bestenliste erstellt, wobei sich die Ewigkeit in diesem Fall aus technischen Gründen auf den Zeitraum seit März 1991 beschränkt.
 
 <div class="bundestag-embed">
   <iframe
-    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=ranking&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
+    data-src="https://stellamo-bundestag-stats.hf.space/?embed=1&amp;view=people&amp;plot=lollipop&amp;start=1991-03-12&amp;controls=hidden&amp;__theme=light"
     title="Abgeordnete mit den meisten Zwischenrufen seit März 1991"
     allow="clipboard-write"
   ></iframe>
@@ -346,11 +343,11 @@ Vor 1991 wurde allerdings im Fließtext ein deutlich anderes Format verwendet, w
 
 ## Zur Entstehung:
 
-Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine ähnliche Auswertung veröffentlicht. Diese beschränkt sich allerdings nur auf die aktuellste Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
+Diese Auswertung ist ursprünglich im Rahmen eines Uniprojekts im Jahr 2024 entstanden, wobei ich die Veröffentlichung leider immer wieder aufgeschoben habe. Mittlerweile wurde auch von „politik&kommunikation“ eine [ähnliche Auswertung](https://www.politik-kommunikation.de/stoeren-spotten-klatschen-strafen/) veröffentlicht. Diese beschränkt sich allerdings nur auf die aktuellste Wahlperiode (deren Auswertung aufgrund der zusätzlichen Metadaten einfacher ist) und lässt einige in meinen Augen interessante Aspekte, wie beispielsweise die Frage „Wer ruft wem dazwischen?“, offen.
 
 <div id="zwischenrufe-pro-1000-saetze"></div>
 
-## Mögliche Fehler
+## Fehlerquellen
 
 Die Zwischenrufe werden aus den Volltexten des DIP (Dokumentations- und Informationssystem für Parlamentsmaterialien) extrahiert. Ihre Qualität hängt daher von der Vollständigkeit und Korrektheit dieser Texte ab. Während der Entwicklung sind unter anderem folgende Fehler aufgefallen:
 
@@ -359,7 +356,7 @@ Die Zwischenrufe werden aus den Volltexten des DIP (Dokumentations- und Informat
 - vollständig fehlende Zwischenrufe im Fließtext
 
 Die fehlenden Zwischenrufe zeigten sich im Vergleich mit der angereicherten XML-Version, die erst ab der 19. Wahlperiode verfügbar ist. 
-Der weitaus größte Teil der Dokumente ist allerdings nicht mit Fehlern behaftet, die allgemeinen Trends bleiben also bestehen. 
+Der weitaus größte Teil der Dokumente ist allerdings nicht mit Fehlern behaftet, und wo Fehler auftreten, betreffen sie meist nur einzelne Passagen. Die allgemeinen Trends bleiben also bestehen.
 
 ## Letzte 30 Tage im Bundestag
 
