@@ -337,7 +337,7 @@ Je nach Darstellung können unter anderem der betrachtete Zeitraum, die Auswahl 
 ## Für technisch versierte Leser:
 
 Seit Beginn der 19. Wahlperiode (Oktober 2017) sind Zwischenrufe (und z. B. auch Beifall) in den XML-Protokollen durch eigene `<kommentar>`-Tags gekennzeichnet. Das macht die Auswertung ungemein einfacher. Davor waren sie einfach Teil des Fließtextes. Um trotzdem einen längeren Zeitraum abzudecken, werden die Zwischenrufe aus den älteren Protokollen mit einem (in der Komplexität etwas ausgearteten) RegEx direkt aus dem Fließtext extrahiert und anschließend noch einmal durch einen Namensabgleich überprüft.
-Neu veröffentlichte Fließtexte werden tagesaktuell (jeweils Bereitstellung per API) und automatisiert eingearbeitet.
+Neu veröffentlichte Fließtexte werden tagesaktuell (jeweils nach Bereitstellung per API) und automatisiert eingearbeitet.
 
 Vor 1991 wurde allerdings im Fließtext ein deutlich anderes Format verwendet, weshalb sich die Analyse auf die Daten ab 1991 beschränkt.
 
