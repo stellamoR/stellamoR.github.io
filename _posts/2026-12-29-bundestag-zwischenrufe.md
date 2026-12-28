@@ -389,6 +389,11 @@ Wer sich selbst ein Bild vom aktuellen Umgangston im Bundestag machen möchte, f
   ></iframe>
 </div>
 
+## Lizenz
+
+Text und Grafiken dieses Beitrags sowie die aufbereiteten Daten stehen unter der Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de) (Robin Sternberg). 
+Nicht davon betroffen sind (offensichtlich) die zitierten Zwischenrufe und die zugrunde liegenden Plenarprotokolle des Deutschen Bundestags.
+
 <script>
   (() => {
     const spaceOrigin = "https://stellamo-bundestag-stats.hf.space";
