@@ -151,7 +151,7 @@ Ich vermute, dass der ein oder andere Leser an dieser Stelle bereits eine recht 
 
 Zumindest für die Jahre 2022 bis 2024 war es allerdings die Unionsfraktion, die die Redebeiträge anderer Fraktionen am meisten störte.
 
-Wie eingangs bereits erwähnt, hat die Begeisterung der Union für diese Form der parlamentarischen Beteiligung mit dem Regierungswechsel 2025 allerdings erheblich nachgelassen.
+Die Begeisterung der Union für diese Form der parlamentarischen Beteiligung hat mit dem Regierungswechsel 2025 allerdings erheblich nachgelassen.
 Bei den Grünen lässt sich ungefähr zur selben Zeit die gegenteilige Entwicklung beobachten.
 
 ## Macht Regieren leise?
@@ -218,7 +218,7 @@ Um dieser Frage nachzugehen, folgt hier die in meinen Augen interessanteste Graf
   ></iframe>
 </div>
 
-Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal von der aktuellen (_2025-2029 (20. Bundestag)_) zur vergangenen Legislaturperiode wechselt (_2021-2025 (20. Bundestag)_). Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
+Auffällig ist hier unter anderem, wie selten sich die beiden Regierungsfraktionen gegenseitig unterbrechen. Besonders anschaulich wird das Ganze, wenn man unterhalb der Grafik einmal von der aktuellen (_2025-2029 (21. Bundestag)_) zur vergangenen Legislaturperiode wechselt (_2021-2025 (20. Bundestag)_). Hier lässt sich die damalige Ampelkoalition recht gut an dem hellen 3×3-Quadrat aus SPD, Grünen und FDP erkennen.
 
 
 Während beispielsweise die Union in der vergangenen Legislaturperiode der SPD noch häufiger dazwischengerufen hat als jeder anderen Fraktion, ist die SPD mittlerweile diejenige Fraktion, der die Union am seltensten dazwischenruft.
